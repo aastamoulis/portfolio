@@ -1,0 +1,444 @@
+body { 
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    user-select: none;
+    align-items: center;
+    font-family: "Poppins", sans-serif;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #5988ec, #013feb, #0f172a);
+}
+
+.circle1 {
+    position:absolute;
+    z-index: 1;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    background: #38bdf8;
+    filter: blur(70px);
+    top: -20px;
+    right: 10px;
+    animation: float 8s ease-in-out infinite;
+}
+
+.circle2 {
+    position:absolute;
+    z-index: 1;
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    background: #699dff;
+    filter: blur(60px);
+    bottom: 10px;
+    left : 90px;
+    animation: float 10s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translate(0px, 0px);
+    }
+    25%{
+        transform: translate(-30px, 20px);
+    }
+    50% {
+        transform: translate(20px, -20px);
+    }
+    75% {
+        transform: translate(-15px, 25px);
+    }
+    100% {
+        transform: translate(0px, 0px);
+    }
+}
+
+.LoginBox {
+    position: relative;
+    z-index: 10;
+    width: 600px;
+    padding: 90px 70px;
+    padding-bottom: 30px;
+    border: 1.5px solid rgba(255,255,255,0.35);
+    box-shadow:inset 0 1px 1px rgba(255,255,255,0.35), 0 25px 60px rgba(0,0,0,0.30);
+    height: 500px;
+    background: linear-gradient(135deg, rgba(255,255,255,0.25), rgba(255,255,255,0.00));
+    backdrop-filter: blur(10px);
+    color:white;
+    border-radius: 18px;
+}
+
+h1 {
+    color: white;
+}
+
+#LoginBtn {
+    cursor: pointer;
+    border-radius: 5px;
+    padding: 10px 40px;
+    margin-top: 2px;
+    border: none;
+    transition: all 0.3s ease;
+    background: rgba(0,170,255,0.45);
+    backdrop-filter: blur(15px);
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    width: 100%;
+    height: 47px;
+    box-shadow: 0 10px 25px rgba(37,00,235,.4);
+}
+
+#LoginBtn:hover {
+    background: #0052a3;
+    transform: translateY(-2px);
+    box-shadow: 0 0 18px rgba(56,189,248,0.55);
+}
+#LoginBtn:active {
+    transform: translateY(-1px) scale(.98);
+}
+
+input:focus {
+    outline: none;
+    border: 2px solid #0066cc;
+    box-shadow: 0 0 5px rgba(0,102,204,0.3);
+}
+
+input {
+    font-size: 20px;
+}
+
+.LoginBox h1 {
+    text-align: center;
+    padding:20px;
+    margin-top: -20px;
+}
+
+.LoginForm {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.LoginBox input {
+    margin-bottom: 5px ;
+    width: 100%;
+    font-size: 15px;
+    box-sizing: border-box;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+
+.LoginForm label {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.buttonBox {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.rememberBox {
+    width: 17px;
+    height: 17px;
+    display:flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.rememberBox label {
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    gap: 10px;
+    cursor: pointer;
+    color:white;
+    font-size: 15px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+}
+.rememberBox label::before {
+    content: "";
+    width: 22px;
+    height: 16px;
+    border-radius: 6px;
+    border: 1px solid rgba(255,255,255,.5);
+    background: rgba(255,255,255,.07);
+    backdrop-filter: blur(8px);
+    transition: 0.3s;
+}
+
+#remember:checked + label::before {
+    background: #38bdf8;
+    border-color: #38bdf8;
+    box-shadow: 0 0 10px rgba(56,189,248,.7);
+}
+
+#remember:checked + label::after {
+    content: "\2714";
+    position: absolute;
+    margin-left: 7px;
+    margin-top: 0px;
+    font-size: 12px;
+    color: white;
+}
+
+.rememberBox input {
+    width: auto;
+    margin: 0;
+}
+
+#remember {
+    display: none;
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+    accent-color: #38bdf8;
+    border-radius: 20px;
+}
+
+.options { 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 20px
+}
+
+#forgotPassword {
+    color: rgb(198, 232, 243);
+    transition: 0.3s;
+    font-family: "Poppins", sans-serif;
+    font-weight: 550;
+
+}
+
+#forgotPassword:hover {
+    text-decoration: underline;
+    text-shadow: 0 0 8px rgb(98, 181, 230);
+    color: #ffffff;
+}
+
+.singupBox {
+    margin-top: 12px;
+    font-size: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 6px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    color: white;
+}
+
+#singupLink {
+    margin-left: 5px;
+    color:  rgb(198, 232, 243);
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+#singupLink:hover {
+    text-decoration: underline;
+    text-shadow: 0 0 8px rgb(98, 181, 230);
+    color: #ffffff;
+}
+
+.passwordBox {
+    position: relative;
+    width: 100%;
+    border: none;
+    outline: none;
+    transition: 0.3s;
+}
+
+.passwordBox input {
+    width: 100%;
+    padding-right: 45px;
+    box-sizing: border-box;
+    border: 1px solid rgba(252, 252, 252, 0.3);
+}
+
+#username {
+    border: 1px solid rgba(255,255,255,0.3);
+    background: rgba(255,255,255,0.12);
+    color: white;
+}
+
+#eyeIcon {
+    position: absolute;
+    font-size: 15px;
+    top: 45%;
+    right: 25px;
+    transform: translateY(-50%);
+    cursor: pointer;
+    transition: 0.3s;
+    color: rgba(255,255,255,0.75)
+}
+
+#eyeIcon:hover {
+    color: white;
+    text-shadow: 0 0 8px rgba(255,255,255,0.7);
+}
+
+input {
+    background:rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.3);
+    color: white;
+    transition: 0.2s;
+    height: 45px;
+    
+}
+
+input:focus {
+    outline: none;
+    box-shadow: 0 0 15px rgba(255,255,255,0.25);
+}
+
+#remember {
+    cursor: pointer;
+}
+
+input::placeholder {
+    font-size: 14px;
+    color:rgba(255,255,255,0.7);
+}
+
+.error {
+    color: #f85748;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 2px 0 12px 0;
+    text-align: left;
+    line-height: 1.2;
+    opacity: 0;
+    transform: translateY(-5px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    min-height: 18px;
+}
+
+.error.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#loginError {
+    width: 100%;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 1px;
+    min-height: 20px;
+}
+
+label {
+    font-family: "Poppins", sans-serif;
+    color: white;
+}
+
+.activeLabel {
+    color: white;
+    text-shadow: 0 0 15px rgba(255,255,255,0.9);
+    transition: 0.3s;
+}
+
+.divider {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 8px 0;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: rgba(255,255,255,0.25);
+}
+
+.divider span{
+    margin: 0 12px;
+    color: rgba(255,255,255,0.7);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+    -webkit-text-fill-color: white !important;
+    -webkit-box-shadow: 0 0 0 1000px rgba(255,255,255,0.07) inset !important;
+    box-shadow: 0 0 0 1000px rgba(255,255,255,0.07) inset !important;
+    transition: background-color 5000s ease-in-out 0s;
+}
+
+@media (max-width: 768px) {
+    .LoginBox {
+        width: calc(90% - 40px);
+        max-width: 600px;
+        padding: 35px 25px;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    input {
+        width: 100%;
+    }
+
+    #loginBtn {
+        width: 100%
+    }
+}
+
+@media (max-width: 480px) {
+
+    .LoginBox {
+        width: calc(90% - 40px);
+        padding: 25px 18px;
+    }
+
+
+    .loginBox h1 {
+        font-size: 38px;
+    }
+
+    .inputBox input {
+        font-size: 15px;
+        height: 45px;
+    }
+
+    #loginBtn {
+        height: 45px;
+        font-size: 16px;
+    }
+
+    .rememberBox {
+        font-size: 14px;
+    }
+
+
+    .circle1 {
+        width: 160px;
+        height: 160px;
+    }
+
+    .circle2 {
+        width: 200px;
+        height: 200px;
+    }
+
+}

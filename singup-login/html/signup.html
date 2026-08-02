@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="el">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/signup.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+        <title>Sing Up</title>
+    </head>
+    <body>
+        <div class="circle1"></div>
+        <div class="circle2"></div>
+        <div class="singupBox">
+            <h1>Create Account</h1>
+            <form class="singupForm">
+                <label for="username" id="usernameLabel">Username</label>
+                <input type="text" id="username" placeholder="Username">
+                <p id="usernameError" class="errorMessage"></p>
+
+                <label for="email" id="emailLabel">Email</label>
+                <input type="email" id="email" placeholder="Email">
+                <p id="emailError" class="errorMessage"></p>
+                 
+                <label for="password" id="passwordLabel">Password</label>
+                <div class="passwordBox">
+                <input type="password" id="password" placeholder="Password">
+                <span class="togglePassword">
+                    <i class="fa-solid fa-eye-slash" id="eyeIcon"></i>
+                </span>
+                </div>
+                <p id="passwordError" class="errorMessage"></p>
+
+                <label for="confirmPassword" id="confirmPasswordLabel">Confirm Password</label>
+                <div class="passwordBox">
+                <input type="password" id="confirmPassword" placeholder="Confirm Password">
+                <span class="togglePassword">
+                    <i class="fa-solid fa-eye-slash" id="eyeIcon"></i>
+                </span>
+                </div>
+                <p id="confirmPasswordError" class="errorMessage"></p>
+
+                <div class="termsBox">
+                    <input type="checkbox" id="terms">
+                    <label for="terms">I agree to the Terms and Conditions</lable>
+                </div>
+                <p id="termsBoxError" class="errorMessage"></p>
+
+                <div class="buttonBox">
+                    <button id="createAccountBtn">Create Account</button>
+                </div>
+
+                <div class="divider">
+                    <span>OR</span>
+                </div>
+                </form>
+
+                <div class="loginBox">
+                    <span>Already have an account?</span>
+                    <a href="login.html" id="loginLink">Login</a>
+                </div>
+            
+        </div>
+    </body>
+    <script src="js/signup.js"></script>
+</html>

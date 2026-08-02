@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="css/todo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <div class="blur blu1"></div>
+    <div class="blur blu2"></div>
+    <main class="container">
+        <header>
+            <div class="logo">
+            </div>
+            
+            <h1>To-Do List</h1>
+
+            <p>Organise your tasks and get things done</p>
+
+            <div class="line"></div>
+
+            </header>
+
+            <section class="task-input">
+                <div class="task-input-wrapper"> 
+                    <input type="text" placeholder="Add a new task..."> 
+                    <select class="task-category"> 
+                        <option value="study">Study</option>
+                        <option value="work">Work</option> 
+                        <option value="health">Health</option>
+                        <option value="personal">Personal</option> 
+                        <option value="important">Important</option> 
+                    </select> 
+                    <button>Add Task</button> 
+                </div> 
+            </section>
+            <section class="filters">
+                <div class="filter-buttons">
+                    <button class="active">All</button>
+                    <button>Active</button>
+                    <button>Completed</button>
+                </div>
+                <button class="clear-completed">Clear completed</button>
+            </section>
+
+            <section class="task-list">
+                <article class="task">
+                    <div class="task-left">
+                    <input type="checkbox" id="task1">
+                    <label for="task1">Learn Javascript</label>
+                    <span class="badge study">Study</span>
+                    </div>
+                    <button class="delete-btn">
+                        <i class="fa-solid fa-trash"></i>
+                    </button>
+                    </div>
+                </article>
+                <article class="task">
+                    <div class="task-left">
+                        <input type="checkbox" id="task2">
+                        <label for="task2">Build a portfolio website<label>
+                        <span class="badge important">Important</span>
+                    </div>
+                    <button class="delete-btn">
+                        <i class="fa-solid fa-trash"></i>
+                    </button>
+                </article>
+                <article class="task">
+                    <div class="task-left">
+                        <input type="checkbox"  id="task3">
+                        <label for="task3">Go to the gym</label>
+                        <span class="badge health">Health</span>
+                    </div>
+                    <button class="delete-btn">
+                        <i class="fa-solid fa-trash"></i>
+                    </button>
+                </article>
+                    <article class="task">
+                    <div class="task-left">
+                        <input type="checkbox"  id="task4">
+                        <label for="task4">Read a book</label>
+                        <span class="badge personal">Personal</span>
+                    </div>
+                    <button class="delete-btn">
+                        <i class="fa-solid fa-trash"></i>
+                    </button>
+                </article>
+            </section>
+
+
+               
+            <footer>
+                <p>
+                    <span class="total-tasks">4</span> tasks total
+                    &bull;
+                    <span class="completed-tasks">1</span> completed
+                </p>
+            </footer>
+
+            </main>
+
+    <script src="js/todo.js"></script>
+</body>
+</html>

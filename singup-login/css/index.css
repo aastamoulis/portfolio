@@ -1,0 +1,156 @@
+ body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    user-select: none;
+    align-items: center;
+    font-family: "Poppins", sans-serif;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #5988ec, #013feb, #0f172a);
+}
+
+.circle1 {
+    position:absolute;
+    z-index: 1;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    background: #38bdf8;
+    filter: blur(70px);
+    top: -20px;
+    right: 10px;
+    animation: float 8s ease-in-out infinite;
+}
+
+.circle2 {
+    position:absolute;
+    z-index: 1;
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    background: #699dff;
+    filter: blur(60px);
+    bottom: 10px;
+    left : 90px;
+    animation: float 10s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translate(0px, 0px);
+    }
+    25%{
+        transform: translate(-30px, 20px);
+    }
+    50% {
+        transform: translate(20px, -20px);
+    }
+    75% {
+        transform: translate(-15px, 25px);
+    }
+    100% {
+        transform: translate(0px, 0px);
+    }
+}
+
+.welcomeBox {
+    position: relative;
+    z-index: 10;
+    width: 500px;
+    padding: 45px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.25);
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
+    height: 500px;
+    background: linear-gradient(135deg, rgba(255,255,255,0.25), rgba(255,255,255,0.00));
+    backdrop-filter: blur(15px);
+    color:white;
+    border-radius: 18px;
+}
+
+.welcomeBox {
+    height: 250px;
+    width: 500px;
+    padding: 50px;
+}
+.welcomeBox h1 {
+    font-size: 38px;
+    margin-bottom: 18px;
+}
+
+.welcomeBox p {
+    margin-bottom: 35px;
+    color: rgba(255,255,255,.8);
+    font-size: 18px;
+}
+
+#logoutBtn {
+    cursor: pointer;
+    border-radius: 5px;
+    padding: 10px 40px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    background: rgba(0,170,255,0.45);
+    backdrop-filter: blur(15px);
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    width: 100%;
+    height: 48px;
+    box-shadow: 0 10px 25px rgba(37,00,235,.4);
+}
+
+#logoutBtn:hover {
+     background: #0052a3;
+    transform: translateY(-2px);
+    box-shadow: 0 0 18px rgba(56,189,248,0.55);
+}
+
+#logoutBtn:active {
+    transform: translateY(-1px) scale(.98);
+}
+
+#succesMessage {
+    color: #ffffff;
+    text-shadow:
+    0 0 8px rgb(255,255,255,0.9),
+    0 0 16px rgba(56,289,248,0.9),
+    0 0 28px rgba(56,289,248,0.8);
+}
+
+@media (max-width: 768px) {
+    .welcomeBox {
+        width: calc(100% - 40%);
+        max-width: 350px;
+        margin: 20px auto;
+        padding: 25px;
+    }
+
+    #welcomeMessage {
+        font-size: 38px;
+    }
+
+    #succesMessage {
+        font-size: 18px;
+    }
+
+    #logoutBtn {
+        width: 100%;
+    }
+}
+@media (max-width: 480px) {
+
+    #welcomeMessage {
+        font-size: 30px;
+    }
+
+    #succesMessage {
+        font-size: 16px;
+    }
+}
+
