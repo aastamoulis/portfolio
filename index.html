@@ -11,9 +11,10 @@
             <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;%display=swap" rel="stylesheet">
             <!-- Font Awesome -->
             <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+            <link rel="preload" as="image" href="images/portfolio-background.webp">
     </head>
     <body>
-        <div class="space-bg"></div>
+        <div class="portfolio-bg"></div>
         <header class="header">
             <nav class="navbar">
                 <div class="logo">
@@ -34,7 +35,17 @@
                         <i class="fa-brands fa-linkedin-in"></i>
                     </a>
                 </div>
+                <button class="hamburger" id="hamburger">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
             </nav>
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="#hero" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
         </header>
 
         <!-- HERO -->

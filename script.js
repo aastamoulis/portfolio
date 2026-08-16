@@ -143,5 +143,22 @@ nameInput.addEventListener("input", validateName);
 emailInput.addEventListener("input", validateEmail);
 messageInput.addEventListener("input", validateMessage);
 
+const hamburger = document.querySelector("#hamburger");
+const mobileMenu = document.querySelector("#mobileMenu");
 
 
+hamburger.addEventListener("click", () => {
+    mobileMenu.classList.toggle("active");
+});
+
+mobileMenu.addEventListener("click", (event) => {
+    if (event.target.tagName === "A") {
+        mobileMenu.classList.remove("active");
+    }
+});
+
+document.addEventListener("click", (event) => {
+    if (!mobileMenu.contains(event.target) && !hamburger.contains(event.target)) {
+        mobileMenu.classList.remove("active");
+    }
+})
